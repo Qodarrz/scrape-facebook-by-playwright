@@ -1,0 +1,5 @@
+.venv
+.codex
+.agents
+.playwright-agent
+_pycache_
